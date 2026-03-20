@@ -139,6 +139,8 @@ export default function Login() {
         <p className="terms">
           By continuing, you agree to Amazon's Conditions of Use and Privacy Notice.
         </p>
+        
+
       </form>
     </div>
   );

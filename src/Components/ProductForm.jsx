@@ -10,23 +10,11 @@ export default function ProductForm(){
 
   const [form,setForm] = useState({
     name:"",
-    price:"",
+    price:"", 
     stock:"",
     categoryId:""
   })
 
-  // const handleSubmit = (e)=>{
-  //   e.preventDefault()
-
-  //   dispatch(addProduct(form))
-
-  //   setForm({
-  //     name:"",
-  //     price:"",
-  //     stock:"",
-  //     categoryId:""
-  //   })
-  // }
 
 
 

@@ -84,12 +84,13 @@ export default function Register() {
     const { confirmPassword, ...userData } = form;
 
     dispatch(register(userData));
+    console.log("🥘 userData", userData);
 
     toast.info("Account created successfully 🎉");
 
     setTimeout(() => {
       navigate("/login");
-    }, 1500);
+    }, 2000);
   };
 
   return (

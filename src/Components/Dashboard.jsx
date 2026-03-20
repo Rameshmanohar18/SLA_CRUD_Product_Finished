@@ -7,7 +7,7 @@ export default function Dashboard(){
   const categories = useSelector(state => state.categories)
   const products = useSelector(state => state.products)
 
-  const dispatch = useDispatch()
+  const dispatch = useDispatch()    
   const navigate = useNavigate()
 
  const handleLogout = () => {
